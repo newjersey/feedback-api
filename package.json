@@ -45,7 +45,7 @@
     "@biomejs/biome": "2.5.15",
     "@types/aws-lambda": "8.10.165",
     "@types/node": "26.6.12",
-    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/eslint-plugin": "8.76.0",
     "@typescript-eslint/parser": "8.75.0",
     "aws-cdk": "2.1148.1",
     "esbuild": "0.28.2",
